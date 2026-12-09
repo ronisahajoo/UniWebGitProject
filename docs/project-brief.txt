@@ -1,0 +1,63 @@
+Name: Project Brief
+Draft for the team, 8 October 2026. The name is a placeholder and can be changed.
+
+Summary
+Students currently waste time hunting for timetables, event posters and opening hours in many different places. puts it all in one website.
+A student picks their course and clubs, and their timetable and relevant events appear straight away. Clubs get their own pages, a marketing admin controls official event postings, and an interactive campus map helps people find buildings, vending machines, water dispensers and classrooms.
+
+Core Features (Version 1)
+
+Timetables: choose your course and see your timetable, plus other cohorts' timetables.
+		Replacement classes: CRs and VCRs update the timetable.
+
+Clubs: join the clubs you are interested in. Each club has its own page.
+
+Events calendar: one place for all event details, posted only by the marketing admin.
+
+News-style feed: the most recent events sit at the top of the page, with countdowns for upcoming events.
+
+Email reminders: (ALL IMPORTANT NOTIFICATIONS ARE sent before an event VIA EMAIL) - customizable (user can set when they prefer the emails to be sent)
+			Clash alerts: automatic notification when an event overlaps with your classes. If an event clashes with due assignments or classes, it will notify what is due and what clashes there are
+
+Custom planner: a customizable revision and class time planner.
+
+Community chat: a socials tab.(example: nightvault socials tab)
+
+	
+Other schedules: opening times for places such as Badshaah and the cafeteria
+
+campus map: click a building to get walking directions to it.
+		a cleaner, more modern map of the university, with live event locations.
+		Navigation points: buildings, vending machines, classes and water dispensers.
+	
+
+Facrep updates (Bhavish's idea): faculty reps post updates, leaving a trail of what they said or did.
+
+
+Future Features
+
+Event and assignment links: events connect with assignments and classes.
+Transport times (2nd idea): bus and transport schedules.
+Camera navigation (Ismail's idea): point your camera and get a trail or arrow to your destination, Strava-style.
+
+Users and Access
+User	Login?	Can do
+Visitor	No	Browse events, schedules and map; request an event upload (if they want access to specific groups timetable or other access, then they need a login account)
+Student	Yes	See own and other groups' timetables, pick clubs, get reminders
+Club president	Yes (assigned credentials)	Manage their club's page
+Marketing team (club PRO)	Yes	Add and approve official events
+Admin	Yes	Manage all accounts and content
+CR/VCR	Yes	Update replacement classes
+
+Use Cases
+A first-year logs in, selects their course and instantly sees their week.
+A student gets an email that a club event is tomorrow, and a clash alert if it overlaps with a lecture.
+A new student clicks the lecture hall on the map and gets walking directions.
+A club president posts an event request, and marketing approves it so it shows in the feed.
+A visitor checks whether the cafeteria is open without logging in.
+
+
+Documents to Prepare
+Presentable project document: this brief, polished for presenting.
+UML user workflow: what each user must do and can do, including validation, actions and permissions per role.
+UI prototype: simple drawings or a basic design of the main screens.

@@ -1,0 +1,37 @@
+# CLAUDE.md
+
+## Project Overview
+We are building **CampusHub** (placeholder name), a centralized university web platform to help students navigate campus life, schedules, and opportunities in one place.
+
+Core Version 1 areas include:
+- **Timetables & Replacement Classes:** Course/cohort timetables, with replacement class updates managed by CRs and VCRs.
+- **Clubs:** Club discovery, joining clubs, and dedicated club pages.
+- **Events & News Feed:** Marketing-approved official events, presented in a recent-first news-style feed with upcoming event countdowns.
+- **Notifications & Clash Alerts:** Customizable email reminders before events, plus automatic clash alerts when events overlap with classes or due assignments.
+- **Planner & Community:** A customizable revision/class planner and a community chat/socials tab.
+- **Schedules & Campus Map:** Opening hours (such as Badshaah and the cafeteria) and an interactive map with walking directions, live event locations, and points of interest (buildings, vending machines, classrooms, water dispensers).
+- **Facrep Updates:** Updates posted by faculty representatives with a visible trail of actions/statements.
+
+Future/planned ideas include deeper event-to-assignment/class links, transport/bus schedules, and camera-based walking navigation.
+
+## Roles & Access
+- **Visitor (no login):** Browse events, schedules, and map; request an event upload.
+- **Student:** View own and other cohorts' timetables, pick clubs, receive reminders/clash alerts, use planner/chat/map.
+- **Club President:** Manage their club's page (and submit event requests).
+- **Marketing Team (Club PRO):** Add and approve official events.
+- **CR / VCR:** Update replacement classes.
+- **Admin:** Manage all accounts and content.
+
+## Documentation Structure
+Keep project documentation organized under `docs/`:
+- `docs/project-brief.txt` (or `.md`) — Source project brief and brainstorm notes.
+- `docs/polished-brief.md` — Finalized, presentation-ready project brief.
+- `docs/uml-user-workflows.md` — User workflows covering actions, validations, and permissions per role.
+- `docs/ui-prototypes/` — Screen wireframes, layout descriptions, or low-fidelity UI prototypes.
+
+## Working Agreement (Read Carefully)
+1. **No custom skills or sub-agents are installed yet:** Rely on thorough analysis, clear structure, and explicit assumptions.
+2. **Analysis & Clarification First:** When asked to review or start documentation, first examine the brief as a **student user** and as a **software requirements / developer specialist**. Surface missing needs, edge cases, role conflicts, and scope risks, then ask **numbered, grouped clarifying questions** on new ideas, ambiguities, and design choices.
+3. **Do Not Finalize Prematurely:** Do not write final versions of the polished brief, UML workflows, or UI prototypes until the user answers the clarifying questions—unless explicitly asked for a rough draft.
+4. **Mark Assumptions Explicitly:** Whenever an assumption is necessary to keep moving, label it clearly as `[ASSUMPTION]` rather than stating it as confirmed fact.
+  

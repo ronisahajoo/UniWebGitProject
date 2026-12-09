@@ -1,0 +1,66 @@
+UOM Project
+
+Just the idea you will be working on, whats the title, a brief summary, and future things you would like to add to it and use case
+
+atish in dir preferable zt servi html, css, learn the basics. but yes zt kav fair emp pages ar html,css and then move to react and learn. for backend, i wouldnt use django vue ki zt p deja fair sa dans web. maybe id use MangoDB
+
+1st idea:
+
+a platform where students can get access to theirs and other cohorts' timetable
+
+login and put their course they are studying and their timetable will be shown readily available (this helps students from losing time to look for their timetables)
+  put clubs they are interested in
+
+platform also consists of event calendars when clubs organize events. ( one single platform where all event details will be made available ) only marketing admin is allowed to add details
+  each club has their own page
+  like a socials tab ( where most recent events are on the front page or on top of the page like news )
+  countdowns for upcoming events
+  send emails when events are 1 day close
+
+
+other time schedules for other places (like badshaah opening time, cafetaria)
+
+map (sometimes live where event is being held) AND ANother more innovated/ map remake of campus)
+
+to navigate (for example try to click on a building and it shows you walking directions to your destination)
+
+navigation consists of buildings, vending machine, classes, water dispensers, 
+	(ismail's idea: use camera and shows you where to navigate - trail like strava or points to where the destination is)
+
+Bhavish's idea: a platform where facreps can post on and gives updates (also leaves a trail of what they said or did)
+
+
+2nd idea (maybe as a new feature):
+transport times made available
+
+
+08/10/2026
+DOCUMENT
+presentable document
+
+Create a user workflow of how the website will work - UML
+	- what the user will be required to do and can do, validation, actions etc
+USERS - admin
+	normal users -	does not need login
+			can make a request to upload an even 
+			if they want access to specific groups timetable or other access, then they need a login account
+	president of clubs - will have a certain username and password login
+	marketing team - 
+
+UI prototype
+	even drawing, simple design of a basic UI
+
+
+community chat (socials page)
+time table - CR VCR to update replacement classes
+
+
+If an event is clashing with your classes it can automatically notify you
+Event connect with assignments and classes
+A customizable time planner for revision or classes
+
+Map - design a new map for university
+
+
+
+
