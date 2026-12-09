@@ -37,4 +37,3 @@ Accounts and roles, course/cohort timetables with replacement-class updates, clu
 
 - Clarify before finalising: mark guesses as `[ASSUMPTION]` and don't write final documents until the open questions are answered.
 - Keep documentation under `docs/`.
-- The repo includes Claude Code agent definitions in `.claude/agents/`. They still carry a note imported from another project, which needs cleaning up (see Part 3 of the analysis file).
