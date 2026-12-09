@@ -232,30 +232,30 @@ Answer by number. Each question has a **suggested default**. Replying "default" 
 
 ### A. Must-Clarify Blockers
 
-1. **Is this a documents-only assignment, or will you also build it?** The deliverables listed are a brief, UML and UI prototypes. *Default: documents now, build later. Design for buildability.*
-2. **Product name:** keep "CampusHub" as the working name, or are you choosing a final one? *Default: keep CampusHub.*
-3. **Is this specifically the University of Mauritius?** This affects faculty structure, the data protection law, local venues (Badshaah) and holidays. *Default: yes, UoM.*
-4. **Who is "Marketing Team (Club PRO)"?** (a) one central university/student-union marketing team that approves *all* events, or (b) each club's PRO, who approves their own club's events? The brief says both ("marketing admin" vs "club PRO"). *Default: (a) central team; a club PRO is a club committee member who can submit requests like the president.*
-5. **Clash alerts "with due assignments":** v1 has no assignment data (assignment links are a future feature). Drop assignments from v1 clash alerts, or should students enter their own deadlines in the planner? *Default: v1 checks classes only; deadlines come later via the planner.*
+1. **Is this a documents-only assignment, or will you also build it?** The deliverables listed are a brief, UML and UI prototypes. *documents now, build later. Design for buildability.* 
+2. **Product name:** keep "CampusHub" as the working name, or are you choosing a final one? *keep CampusHub but still open for change.*
+3. **Is this specifically the University of Mauritius?** This affects faculty structure, the data protection law, local venues (Badshaah) and holidays. *yes, UoM.*
+4. **Who is "Marketing Team (Club PRO)"?** (a) one central university/student-union marketing team that approves *all* events, or (b) each club's PRO, who approves their own club's events? The brief says both ("marketing admin" vs "club PRO"). *(b).*
+5. **Clash alerts "with due assignments":** v1 has no assignment data (assignment links are a future feature). Drop assignments from v1 clash alerts, or should students enter their own deadlines in the planner? *v1 checks classes only; deadlines come later via the planner.*
 6. **Who can submit event requests?** Visitor (brief says yes), president (yes), ordinary student (unclear), CR/VCR/facrep (unclear). *Default: presidents/PROs for club events; any student or visitor may *request*; all go through marketing.*
 7. **Can visitors see any timetables?** The brief lets visitors browse "schedules", but the brainstorm says group timetables need a login. *Default: visitors see opening hours only, not class timetables.*
-8. **Visitor event requests:** who are these visitors (external companies, alumni, the public?), and what verification is needed? *Default: name + email + email verification + CAPTCHA, marked "external".*
+8. **Visitor event requests:** who are these visitors (external companies, alumni, the public?), and what verification is needed? *Visitors are anyone that enters the website. name + email + email verification + CAPTCHA, marked "external".*
 9. **Registration:** university email only, or any email? Does an admin approve accounts? *Default: university email domain with verification; no manual approval.*
-10. **Club president "assigned credentials":** a shared club login passed on each year, or a role added to the president's personal student account? *Default: role on their personal account, with handover by admin. Shared logins break the audit trail.*
-11. **Who enters the base semester timetable,** and from what source (university PDF, spreadsheet, manual entry)? *Default: admin imports a spreadsheet each semester; CR/VCR handle changes only.*
-12. **How granular is a student's timetable?** Programme + year only, or also groups (tutorial/lab) and electives/modules? *Default: programme + year + group, with optional electives.*
-13. **Facreps:** are they a separate role? Who appoints them, and who reads their updates (their faculty, or everyone)? *Default: separate role, admin-appointed, updates public to all logged-in students, filterable by faculty.*
-14. **Facrep "trail":** does it mean (a) posts can't be deleted and edits are versioned, (b) a public log of their actions/achievements, or (c) both? *Default: (a).*
+10. **Club president "assigned credentials":** a shared club login passed on each year, or a role added to the president's personal student account? *Default: role on their personal account, with handover by admin. Shared logins break the audit trail.* keep default
+11. **Who enters the base semester timetable,** and from what source (university PDF, spreadsheet, manual entry)? *Default: admin imports a spreadsheet each semester; CR/VCR handle changes only.* keep default
+12. **How granular is a student's timetable?** Programme + year only, or also groups (tutorial/lab) and electives/modules? *Default: programme + year + group, with optional electives.* keep default
+13. **Facreps:** are they a separate role? Who appoints them, and who reads their updates (their faculty, or everyone)? *Default: separate role, admin-appointed, updates public to all logged-in students, filterable by faculty.* keep default
+14. **Facrep "trail":** does it mean (a) posts can't be deleted and edits are versioned, (b) a public log of their actions/achievements, or (c) both? *Default: (a).* i would prefer that deleted posts are kept hidden privatey for the user only, and the trail is a public log of their actions/achievements
 
 ### B. Roles & Permissions
 
-15. Joining a club: instant, or approved by the president? *Default: instant for open clubs; president can mark a club "approval required".*
-16. Can a CR/VCR change timetables **only for their own cohort**? *Default: yes, own cohort only.*
-17. After approval, which event edits go back to marketing review? *Default: changes to date, time or venue, and cancellation, trigger re-review and notify attendees; typo and description edits don't.*
-18. Can marketing edit a club's page or posts directly, or only events? *Default: events only.*
-19. Can a marketing member approve an event they submitted themselves? *Default: no, a second reviewer or an admin is needed.*
-20. Can an admin act as every role, or only manage accounts and content? *Default: admin can do everything, and all admin actions are logged.*
-21. Does a user's role end automatically when the academic year ends? *Default: yes, each role has an expiry date and admin renews it.*
+15. Joining a club: instant, or approved by the president? *Default: instant for open clubs; president can mark a club "approval required".* keep default
+16. Can a CR/VCR change timetables **only for their own cohort**? *Default: yes, own cohort only.* keep default
+17. After approval, which event edits go back to marketing review? *Default: changes to date, time or venue, and cancellation, trigger re-review and notify attendees; typo and description edits don't.* keep default 
+18. Can marketing edit a club's page or posts directly, or only events? *Default: events only.* dont keep default: marketing can edit their club's page or posts directly.
+19. Can a marketing member approve an event they submitted themselves? *Default: no, a second reviewer or an admin is needed.* keep default
+20. Can an admin act as every role, or only manage accounts and content? *Default: admin can do everything, and all admin actions are logged.* keep default
+21. Does a user's role end automatically when the academic year ends? *Default: yes, each role has an expiry date and admin renews it.* do not keep default; every academic year user is prompted to make changes to their profile as to their programme, year, class or club, if any
 
 ### C. New Feature Ideas to Validate (answer: v1 / later / no)
 
