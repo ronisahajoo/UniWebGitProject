@@ -1,5 +1,10 @@
 # CLAUDE.md
 
+## Start Here (Every Session)
+1. Run `git pull` to get the latest changes.
+2. Read `docs/STATUS.md` first. It says where the project is, what was decided and what to do next.
+3. Before you finish, update `docs/STATUS.md` (date, your name, what you did, what's next, new blockers) and include it in your commit.
+
 ## Project Overview
 We are building **CampusHub** (placeholder name), a centralized university web platform to help students navigate campus life, schedules, and opportunities in one place.
 
@@ -24,6 +29,7 @@ Future/planned ideas include deeper event-to-assignment/class links, transport/b
 
 ## Documentation Structure
 Keep project documentation organized under `docs/`:
+- `docs/STATUS.md` — Current progress and next steps. Read first, update last.
 - `docs/project-brief.txt` (or `.md`) — Source project brief and brainstorm notes.
 - `docs/polished-brief.md` — Finalized, presentation-ready project brief.
 - `docs/uml-user-workflows.md` — User workflows covering actions, validations, and permissions per role.

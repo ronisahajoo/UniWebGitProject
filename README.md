@@ -29,9 +29,11 @@ Accounts and roles, course/cohort timetables with replacement-class updates, clu
 
 ## Start here, new contributor
 
-1. Read [CLAUDE.md](CLAUDE.md). It holds the project overview, roles and working rules.
-2. Read the brief, then the analysis file.
-3. Answer or comment on the questions in Part 4 of the analysis file that fall in your area.
+1. `git pull`, then read [docs/STATUS.md](docs/STATUS.md). It is the single source for where we are and what to do next.
+2. Read [CLAUDE.md](CLAUDE.md) for the project overview, roles and working rules.
+3. Read the brief, then the analysis file.
+4. Answer or comment on the questions in Part 4 of the analysis file that fall in your area.
+5. When you stop, update `docs/STATUS.md` and commit it with your changes.
 
 ## Working agreement
 
