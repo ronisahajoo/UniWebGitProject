@@ -146,7 +146,7 @@ Legend: ✅ allowed · 🔸 own scope only · ❓ undecided (see question) · �
 | Capability | Visitor | Student | Club President | Marketing (PRO) | CR / VCR | Facrep | Admin |
 |---|---|---|---|---|---|---|---|
 | View events feed, calendar, map, opening hours | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| View any cohort timetable | ❓ Q7 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| View any cohort timetable | ✅ (Q7) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Set own course, get personal timetable | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Join clubs, get reminders and clash alerts | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Submit event request | ✅ verified (Q8) | ❓ Q6 | 🔸 own club | ✅ | ❓ | ❓ | ✅ |
@@ -238,14 +238,14 @@ Answer by number. Each question has a **suggested default**. Replying "default" 
 4. **Who is "Marketing Team (Club PRO)"?** (a) one central university/student-union marketing team that approves *all* events, or (b) each club's PRO, who approves their own club's events? The brief says both ("marketing admin" vs "club PRO"). *answer: (b) each club's PRO approves their own club's events.*
 5. **Clash alerts "with due assignments":** v1 has no assignment data (assignment links are a future feature). Drop assignments from v1 clash alerts, or should students enter their own deadlines in the planner? *answer: v1 checks classes only; deadlines come later via the planner.*
 6. **Who can submit event requests?** Visitor (brief says yes), president (yes), ordinary student (unclear), CR/VCR/facrep (unclear). *Default: presidents/PROs for club events; any student or visitor may *request*; all go through marketing.* keep default but students or visitor cannot make requests
-7. **Can visitors see any timetables?** The brief lets visitors browse "schedules", but the brainstorm says group timetables need a login. *Default: visitors see opening hours only, not class timetables.* do not keep default; visitors can see timetable when they select a class they want to see their timetable
+7. **Can visitors see any timetables?** The brief lets visitors browse "schedules", but the brainstorm says group timetables need a login. *Default: visitors see opening hours only, not class timetables.* do not keep default; visitors can see timetable when they select a class they want to see their timetable. **Confirmed:** class timetables are public.
 8. **Visitor event requests:** who are these visitors (external companies, alumni, the public?), and what verification is needed? ~~*Visitors are anyone that enters the website. name + email + email verification + CAPTCHA, marked "external".*~~ **Superseded by Q6: visitors cannot submit event requests, so this flow is dropped.**
 9. **Registration:** university email only, or any email? Does an admin approve accounts? *Default: university email domain with verification; no manual approval.* keep default
 10. **Club president "assigned credentials":** a shared club login passed on each year, or a role added to the president's personal student account? *Default: role on their personal account, with handover by admin. Shared logins break the audit trail.* keep default
 11. **Who enters the base semester timetable,** and from what source (university PDF, spreadsheet, manual entry)? *Default: admin imports a spreadsheet each semester; CR/VCR handle changes only.* keep default
 12. **How granular is a student's timetable?** Programme + year only, or also groups (tutorial/lab) and electives/modules? *Default: programme + year + group, with optional electives.* keep default
 13. **Facreps:** are they a separate role? Who appoints them, and who reads their updates (their faculty, or everyone)? *Default: separate role, admin-appointed, updates public to all logged-in students, filterable by faculty.* keep default
-14. **Facrep "trail":** does it mean (a) posts can't be deleted and edits are versioned, (b) a public log of their actions/achievements, or (c) both? *Default: (a).*answer: i would prefer that deleted posts by the owners are kept hidden privatey for that user only, and the trail is a public log of their actions/achievements not showing the deleted posts.
+14. **Facrep "trail":** does it mean (a) posts can't be deleted and edits are versioned, (b) a public log of their actions/achievements, or (c) both? *Default: (a).*answer: i would prefer that deleted posts by the owners are kept hidden privatey for that user only, and the trail is a public log of their actions/achievements not showing the deleted posts. **Confirmed:** admins can see deleted posts (private to owner + admin; never in the public trail).
 
 ### B. Roles & Permissions
 
@@ -255,7 +255,7 @@ Answer by number. Each question has a **suggested default**. Replying "default" 
 18. Can marketing edit a club's page or posts directly, or only events? *Default: events only.* dont keep default: marketing can edit their club's page or posts directly.
 19. Can a marketing member approve an event they submitted themselves? *Default: no, a second reviewer or an admin is needed.* do not keep default; a marketing member can approve their own event they submitted. Self-approval is allowed but every self-approval is written to the admin audit log. [ASSUMPTION: a president's submission needs no separate PRO approval beyond this.]
 20. Can an admin act as every role, or only manage accounts and content? *Default: admin can do everything, and all admin actions are logged.* keep default
-21. Does a user's role end automatically when the academic year ends? *Default: yes, each role has an expiry date and admin renews it.* do not keep default; every academic year, user is prompted to make changes to their profile as to their programme, year, class or club, if any
+21. Does a user's role end automatically when the academic year ends? *Default: yes, each role has an expiry date and admin renews it.* do not keep default; every academic year, user is prompted to make changes to their profile as to their programme, year, class or club, if any. **Confirmed:** if a user lapses or changes, elevated roles (CR/VCR, president, PRO, facrep) end and admin must assign them again.
 
 ### C. New Feature Ideas to Validate (answer: v1 / later / no)
 

@@ -1,6 +1,6 @@
 # Project Status: read this first
 
-**Last updated:** 2026-12-11 by Dhruv
+**Last updated:** 2026-12-11 by Dhruv (with Claude)
 **Stage:** Requirements & planning. No code yet.
 
 ## Where we are
@@ -11,24 +11,24 @@
 
 | Section | Topic | State |
 |---|---|---|
-| A (Q1–14) | Must-clarify blockers | Answered. Q6, Q7 and Q9 are unmarked, so they need confirming. Q4 and Q14 have follow-ups. |
-| B (Q15–21) | Roles & permissions | Answered. Q21 follow-up pending. |
+| A (Q1–14) | Must-clarify blockers | Answered. Q7 and Q14 confirmed. Q6 and Q9 are unmarked, so they need confirming. Q4 has a follow-up. |
+| B (Q15–21) | Roles & permissions | Answered. Q21 confirmed. |
 | C (Q22–35) | New feature ideas | **Not answered** |
 | D (Q36–47) | UX & workflow choices | **Not answered** |
 | E (Q48–54) | Deliverables & process | **Not answered** |
 
 Decisions that differ from the original defaults:
 - **Q4:** each club's PRO approves that club's events (not one central marketing team).
-- **Q14:** deleted facrep posts are kept hidden; the trail is a public log of actions and achievements.
+- **Q14:** deleted facrep posts are kept hidden (owner + admin can see them); the trail is a public log of actions and achievements, without deleted posts.
 - **Q6/Q8:** visitors and ordinary students cannot request events. Q8's visitor flow is dropped (EVT-7 and the Visitor role in CLAUDE.md need updating).
 - **Q19:** marketing may approve their own submissions; every self-approval is audit-logged for admin.
-- **Q7:** visitors can view a class timetable after selecting a class.
+- **Q7:** class timetables are public; visitors can view one after selecting a class.
 - **Q18:** marketing can edit their own club's page and posts directly.
-- **Q21:** no automatic role expiry. Users are prompted each academic year to update programme, year, class and clubs.
+- **Q21:** no automatic role expiry. Users are prompted each academic year to update programme, year, class and clubs. If they lapse or change, elevated roles (CR/VCR, president, PRO, facrep) end and admin must assign them again.
 
 ## What's next
 
-1. Resolve the open follow-ups on Q4, Q6, Q7, Q9, Q14 and Q21.
+1. Resolve the open follow-ups on Q4, Q6 and Q9.
 2. Answer sections C, D and E.
 3. Update the analysis file (permissions matrix, state machines, requirements) to match the answers.
 4. Only then write the deliverables: `polished-brief.md`, `uml-user-workflows.md` and `ui-prototypes/`.
@@ -36,8 +36,6 @@ Decisions that differ from the original defaults:
 ## Open blockers
 
 - Who approves events that don't belong to a club (Q4)?
-- Q7 (public timetables), Q14 (can admin see deleted posts?) and Q21 (role-holder lapse) are still to be clarified.
-- Do elevated roles (CR, president, PRO, facrep) keep access if they ignore the yearly prompt (Q21)?
 
 ## How to keep this file useful
 
