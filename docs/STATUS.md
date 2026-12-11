@@ -18,7 +18,7 @@
 | E (Q48–54) | Deliverables & process | **Not answered** |
 
 Decisions that differ from the original defaults:
-- **Q4:** each club's PRO approves that club's events. Club-less events are approved by the Student Union (or its president). Admin can approve any event.
+- **Q4:** each club's PRO approves that club's events. Club-less events are approved by the Student Union president or vice president (SU is its own role; the treasurer and secretary cannot approve). Admin can approve any event.
 - **Q9:** university student email, verified. Programme, year and class are self-declared. Student-only platform; staff are out of scope for now.
 - **Q14:** deleted facrep posts are kept hidden (owner + admin can see them); the trail is a public log of actions and achievements, without deleted posts.
 - **Q6/Q8:** visitors, ordinary students and CR/VCR cannot submit events. Facreps can (club-less events). Presidents/PROs and the Student Union submit theirs. Q8's visitor flow is dropped (EVT-7 and the Visitor role in CLAUDE.md need updating).
@@ -35,7 +35,7 @@ Decisions that differ from the original defaults:
 
 ## Open blockers
 
-- Is the Student Union its own role or a flag on a user? Needed for the permissions matrix.
+- None from sections A and B.
 
 ## How to keep this file useful
 
