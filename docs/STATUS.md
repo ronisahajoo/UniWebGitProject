@@ -25,6 +25,7 @@ Decisions that differ from the original defaults:
 - **Q19:** marketing may approve their own submissions; every self-approval is audit-logged for admin.
 - **Q7:** class timetables are public; visitors can view one after selecting a class.
 - **Q18:** marketing can edit their own club's page and posts directly.
+- **Demo:** no separate demo mode. The v1 release is a closed test (not a public launch). Dhruv and people they allow can test it, until the team decides on further development. Testers are the GitHub contributors Dhruv allows on the repo. v1 is hosted as one private copy (e.g. a password-protected link) that contributors open. No public hosting is needed. [ASSUMPTION] Contributors get the link and login from Dhruv; no in-app invite system for v1. [ASSUMPTION] v1 launches with only the timetables Dhruv already has (their own class plus a few others), so other cohorts will be empty until loaded.
 - **Q21:** no automatic role expiry. Users are prompted each academic year to update programme, year, class and clubs. If they lapse or change, elevated roles (CR/VCR, president, PRO, facrep) end and admin must assign them again.
 
 ## What's next
