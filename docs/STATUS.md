@@ -1,6 +1,6 @@
 # Project Status: read this first
 
-**Last updated:** 2026-12-09 by Dhruv
+**Last updated:** 2026-12-11 by Dhruv
 **Stage:** Requirements & planning. No code yet.
 
 ## Where we are
@@ -20,6 +20,9 @@
 Decisions that differ from the original defaults:
 - **Q4:** each club's PRO approves that club's events (not one central marketing team).
 - **Q14:** deleted facrep posts are kept hidden; the trail is a public log of actions and achievements.
+- **Q6/Q8:** visitors and ordinary students cannot request events. Q8's visitor flow is dropped (EVT-7 and the Visitor role in CLAUDE.md need updating).
+- **Q19:** marketing may approve their own submissions; every self-approval is audit-logged for admin.
+- **Q7:** visitors can view a class timetable after selecting a class.
 - **Q18:** marketing can edit their own club's page and posts directly.
 - **Q21:** no automatic role expiry. Users are prompted each academic year to update programme, year, class and clubs.
 
@@ -32,7 +35,8 @@ Decisions that differ from the original defaults:
 
 ## Open blockers
 
-- Who approves events that don't belong to a club, and club events submitted by the PRO themselves (Q4/Q19)?
+- Who approves events that don't belong to a club (Q4)?
+- Q7 (public timetables), Q14 (can admin see deleted posts?) and Q21 (role-holder lapse) are still to be clarified.
 - Do elevated roles (CR, president, PRO, facrep) keep access if they ignore the yearly prompt (Q21)?
 
 ## How to keep this file useful
