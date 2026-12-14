@@ -1,7 +1,7 @@
 # CampusHub: Discovery Analysis & Clarification Questions
 
 Working document, 9 December 2026. Not a final deliverable. Nothing here is settled until the team answers Part 4.
-Source: `docs/project-brief.txt` (draft of 8 Oct 2026) and `Project Brainstorming.txt`.
+Source: `docs/project-brief.txt` (draft of 8 Oct 2026) and `docs/project-brainstorming.txt`.
 Anything marked `[ASSUMPTION]` is a guess, not a decision.
 
 ---
@@ -222,7 +222,8 @@ Format options in Q52.
 1. `.claude/agents/qa-expert.md` and `documentation-engineer.md` begin with a **"Shift & Spectrum project note"** copied from another project. It mentions three.js, `docs/decisions/` and tickets, and tells the agent to "work autonomously, do not stop to ask". That contradicts this repo's CLAUDE.md rule to clarify first. Recommend removing the note or rewriting it for CampusHub.
 2. Those agents weren't loaded in this session (they may need a Claude Code restart). CLAUDE.md also says "No custom skills or sub-agents are installed yet", which is now out of date.
 3. The brief's summary line is missing the product name ("…opening hours in many different places. puts it all in one website."), and the header reads "Name: Project Brief".
-4. `Project Brainstorming.txt` sits at the repo root while CLAUDE.md expects source notes under `docs/`.
+4. `Project Brainstorming.txt` sat at the repo root while CLAUDE.md expects source notes under `docs/`. **Done:** moved to `docs/project-brainstorming.txt`.
+5. **Housekeeping (Q54: yes):** brief name fixed, CLAUDE.md roles updated, brainstorm moved. The agent files (`.claude/agents/`) are not in this repo, so there was nothing to fix here; fix them where they live.
 
 ---
 
@@ -295,10 +296,10 @@ Answer by number. Each question has a **suggested default**. Replying "default" 
 
 ### E. Deliverables, Process & Constraints
 
-48. **Deadline and team size**, and who owns which deliverable? *Needed to finalise the phasing.*
-49. **Stack:** confirm React + Node/Express + MongoDB (from the brainstorm), or are you open to PostgreSQL? *Default: as brainstormed; MongoDB is fine at this scale.*
+48. **Deadline and team size**, and who owns which deliverable? *Needed to finalise the phasing.* **Answer:** no deadline and no tasks assigned to specific people. For now the team is only producing documentation.
+49. **Stack:** confirm React + Node/Express + MongoDB (from the brainstorm), or are you open to PostgreSQL? *Default: as brainstormed; MongoDB is fine at this scale.* **Answer:** asked for a recommendation. **Confirmed:** React + Node/Express + PostgreSQL.
 50. **Phasing:** accept the v1 / v1.1 / v2 split in §1.4? *Default: accept, adjusted by your answers above.*
-51. **UML format:** Mermaid in Markdown (renders on GitHub), PlantUML, or draw.io/Lucidchart images? Does your lecturer require specific diagram types (use case, activity, sequence, class, state)? *Default: Mermaid; use case + activity (swimlanes) + state diagrams.*
+51. **UML format:** Mermaid in Markdown (renders on GitHub), PlantUML, or draw.io/Lucidchart images? Does your lecturer require specific diagram types (use case, activity, sequence, class, state)? *Default: Mermaid; use case + activity (swimlanes) + state diagrams.* **Answer:** no lecturer; this is for the team's own understanding. [ASSUMPTION] Mermaid with use case, activity and state diagrams.
 52. **UI prototype format:** (a) low-fi wireframes as clickable HTML pages, (b) Figma, (c) hand drawings that I describe and structure, (d) ASCII/Markdown wireframes? *Default: (a), which also starts your HTML/CSS learning path.*
 53. **Polished brief format:** Markdown in the repo, a Word/PDF document, or slides for presenting? *Default: Markdown source → PDF export, plus a short slide deck if you present.*
-54. **Repo housekeeping (Part 3):** may I fix the agent files' foreign note, update CLAUDE.md, fix the brief's missing name, and move the brainstorm into `docs/`? *Default: yes.*
+54. **Repo housekeeping (Part 3):** may I fix the agent files' foreign note, update CLAUDE.md, fix the brief's missing name, and move the brainstorm into `docs/`? *Default: yes.* **Answer:** yes, done (see Part 3).

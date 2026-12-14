@@ -15,7 +15,7 @@
 | B (Q15–21) | Roles & permissions | Answered. Q21 confirmed. |
 | C (Q22–35) | New feature ideas | Answered (suggestions kept except Q23, Q29, Q32) |
 | D (Q36–47) | UX & workflow choices | Answered (defaults kept; Q39 pending a description, Q42 changed) |
-| E (Q48–54) | Deliverables & process | **Not answered** |
+| E (Q48–54) | Deliverables & process | Answered; Q50, Q52, Q53 are [ASSUMPTION] defaults |
 
 Decisions that differ from the original defaults:
 - **Q4:** each club's PRO approves that club's events. Club-less events are approved by the Student Union president or vice president (SU is its own role; the treasurer and secretary cannot approve). Admin can approve any event.
@@ -33,11 +33,16 @@ Decisions that differ from the original defaults:
 - **Q39:** reference is the Night Vault social feed. [ASSUMPTION] Its contents could not be loaded, so the default stays: post feed with comments, v1.1. Dhruv to describe or screenshot it.
 - **Q42:** no indoor detail or building/classroom photos for now, since there is no source for that data. Map shows only hand-placed points; room lookup covers only rooms Dhruv supplies.
 - **Rest of D:** defaults kept (feed by start time plus "Latest updates" strip; joined clubs + RSVPs, 24 h; per-category toggles; admin + presidents moderate, no anonymity; custom map + Google Maps link-out; pin events at venue; admin-only opening hours; personal planner v1.1; English only; responsive web, PWA later).
+- **Q48:** no deadline, no tasks assigned to individuals. For now the team is only writing documentation.
+- **Q49:** stack confirmed: React + Node/Express + PostgreSQL (chosen over MongoDB because the data is relational and clash checks are time-overlap queries).
+- **Q51:** no lecturer; docs are for the team's own understanding. [ASSUMPTION] Mermaid (use case, activity, state).
+- **Q54:** done. Brief name fixed, CLAUDE.md roles updated, brainstorm moved to `docs/project-brainstorming.txt`. The `.claude/agents` files are not in this repo, so nothing to fix here.
+- **Rest of E:** [ASSUMPTION] defaults kept: accept the v1/v1.1/later phasing (Q50), clickable low-fi HTML prototypes (Q52), Markdown brief exported to PDF (Q53).
 - **Q21:** no automatic role expiry. Users are prompted each academic year to update programme, year, class and clubs. If they lapse or change, elevated roles (CR/VCR, president, PRO, facrep) end and admin must assign them again.
 
 ## What's next
 
-1. Answer section E (and send a description of the Night Vault feed for Q39).
+1. Send a description of the Night Vault feed (Q39).
 2. Update the analysis file (permissions matrix, state machines, requirements) to match the answers.
 3. Only then write the deliverables: `polished-brief.md`, `uml-user-workflows.md` and `ui-prototypes/`.
 

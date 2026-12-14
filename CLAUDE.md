@@ -20,17 +20,21 @@ Core Version 1 areas include:
 Future/planned ideas include deeper event-to-assignment/class links, transport/bus schedules, and camera-based walking navigation.
 
 ## Roles & Access
-- **Visitor (no login):** Browse events, schedules, and map; request an event upload.
+- **Visitor (no login):** Browse events, class timetables (after selecting a class), opening hours, and the map. Visitors cannot submit events.
 - **Student:** View own and other cohorts' timetables, pick clubs, receive reminders/clash alerts, use planner/chat/map.
-- **Club President:** Manage their club's page (and submit event requests).
-- **Marketing Team (Club PRO):** Add and approve official events.
-- **CR / VCR:** Update replacement classes.
+- **Club President:** Manage their club's page and submit club event requests.
+- **Facrep:** Post faculty updates and submit club-less events.
+- **Student Union (president, VP, treasurer, secretary):** Submit union events; only the president and VP approve club-less events.
+- **Marketing Team (Club PRO):** Approve their own club's events and edit their club's page and posts. May approve their own submissions (audit-logged).
+- **CR / VCR:** Update replacement classes and cancellations for their own cohort. Cannot submit events.
 - **Admin:** Manage all accounts and content.
 
 ## Documentation Structure
 Keep project documentation organized under `docs/`:
 - `docs/STATUS.md` — Current progress and next steps. Read first, update last.
-- `docs/project-brief.txt` (or `.md`) — Source project brief and brainstorm notes.
+- `docs/project-brief.txt` (or `.md`) — Source project brief.
+- `docs/project-brainstorming.txt` — Original brainstorm notes.
+- `docs/analysis/01-discovery-and-questions.md` — Analysis, decisions and the numbered Q&A.
 - `docs/polished-brief.md` — Finalized, presentation-ready project brief.
 - `docs/uml-user-workflows.md` — User workflows covering actions, validations, and permissions per role.
 - `docs/ui-prototypes/` — Screen wireframes, layout descriptions, or low-fidelity UI prototypes.

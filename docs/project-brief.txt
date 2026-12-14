@@ -1,8 +1,8 @@
-Name: Project Brief
+Name: CampusHub (placeholder name)
 Draft for the team, 8 October 2026. The name is a placeholder and can be changed.
 
 Summary
-Students currently waste time hunting for timetables, event posters and opening hours in many different places. puts it all in one website.
+Students currently waste time hunting for timetables, event posters and opening hours in many different places. CampusHub puts it all in one website.
 A student picks their course and clubs, and their timetable and relevant events appear straight away. Clubs get their own pages, a marketing admin controls official event postings, and an interactive campus map helps people find buildings, vending machines, water dispensers and classrooms.
 
 Core Features (Version 1)
