@@ -32,6 +32,7 @@ Decisions that differ from the original defaults:
 - **Rest of C:** [ASSUMPTION] all other items follow my suggestions (v1: Q22, Q25, Q26, Q33, Q34; v1.1: Q24, Q27, Q28, Q30, Q31; later: Q35). Dhruv to correct if wrong.
 - **Q39:** confirmed from a Night Vault screenshot: Reddit-style post feed in communities, with votes, comments, save, search and a recent-posts panel. v1.1.
 - **Q42:** no indoor detail or building/classroom photos for now, since there is no source for that data. Map shows only hand-placed points; room lookup covers only rooms Dhruv supplies.
+- **Q40:** confirmed no anonymity, even though Night Vault posts as "Anon". Admin and club presidents moderate.
 - **Rest of D:** defaults kept (feed by start time plus "Latest updates" strip; joined clubs + RSVPs, 24 h; per-category toggles; admin + presidents moderate, no anonymity; custom map + Google Maps link-out; pin events at venue; admin-only opening hours; personal planner v1.1; English only; responsive web, PWA later).
 - **Q48:** no deadline, no tasks assigned to individuals. For now the team is only writing documentation.
 - **Q49:** stack confirmed: React + Node/Express + PostgreSQL (chosen over MongoDB because the data is relational and clash checks are time-overlap queries).
@@ -42,9 +43,9 @@ Decisions that differ from the original defaults:
 
 ## What's next
 
-1. Decide Q40 again: Night Vault posts anonymously ("Anon"), but the recorded answer is no anonymity. Keep no anonymity, or allow anonymous posting (moderation still able to see the author)?
+1. Review `polished-brief.md` and correct anything wrong.
 2. Analysis file updated (done 2026-12-14): phasing 1.4, requirements 2.1, permissions matrix 2.3, state machines 2.4, stack. Review it and flag anything wrong.
-3. Then write the deliverables: `polished-brief.md`, `uml-user-workflows.md` and `ui-prototypes/`.
+3. `polished-brief.md` written (2026-12-14). Still to write: `uml-user-workflows.md` and `ui-prototypes/`.
 
 ## Open blockers
 
