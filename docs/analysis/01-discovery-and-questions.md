@@ -259,17 +259,19 @@ Answer by number. Each question has a **suggested default**. Replying "default" 
 
 ### C. New Feature Ideas to Validate (answer: v1 / later / no)
 
+*[ASSUMPTION] Q22, Q24–28, Q30, Q31, Q33–35 follow the suggestions below; only Q23, Q29 and Q32 were changed.*
+
 22. **Cancellations and room changes** by CR/VCR, not only replacements. *Suggest: v1.*
-23. **Urgent notifications** for same-day class changes: email + in-app, or also SMS/push? *Suggest: v1 email + in-app banner; push later.*
+23. **Urgent notifications** for same-day class changes: email + in-app, or also SMS/push? *Suggest: v1 email + in-app banner; push later.* **Answer:** in-app banner stays v1; email for urgent changes moves to v1.1; push stays later.
 24. **Exam timetable** view. *Suggest: v1.1.*
 25. **"Today / Next up" dashboard card** with next class, room and walking time. *Suggest: v1.*
 26. **Term calendar** (semesters, teaching weeks, holidays, exam period). *Suggest: v1, admin-managed.*
 27. **Event RSVP / "Interested"** with optional capacity. *Suggest: v1.1 (v1 if reminders should go only to interested users).*
 28. **Add-to-calendar (.ics / Google Calendar)** for events and the timetable. *Suggest: v1.1.*
-29. **In-app notification centre** and **daily digest** option. *Suggest: v1.1.*
+29. **In-app notification centre** and **daily digest** option. *Suggest: v1.1.* **Answer:** notification inbox (centre) is v1; the email summary/digest is v1.1.
 30. **Club-only announcements** from presidents to members. *Suggest: v1.1.*
 31. **Offline/low-signal mode:** cached timetable and map (PWA). *Suggest: v1.1.*
-32. **Extra map layers:** toilets, accessible routes/lifts, prayer rooms, ATMs, printers, parking, bus stops, food. *Suggest: v1 for a chosen subset; tell me which.*
+32. **Extra map layers:** toilets, accessible routes/lifts, prayer rooms, ATMs, printers, parking, bus stops, food. *Suggest: v1 for a chosen subset; tell me which.* **Answer:** later. v1 keeps only the core points of interest (buildings, vending machines, classrooms, water dispensers).
 33. **Global search** (rooms, buildings, clubs, events). *Suggest: v1, basic.*
 34. **"Official" badge + "last updated"** on timetable entries, hours and events. *Suggest: v1.*
 35. **Freshers / orientation mode** (guided campus tour, first-week checklist). *Suggest: later.*

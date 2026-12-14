@@ -1,6 +1,6 @@
 # Project Status: read this first
 
-**Last updated:** 2026-12-11 by Dhruv (with Claude)
+**Last updated:** 2026-12-14 by Dhruv (with Claude)
 **Stage:** Requirements & planning. No code yet.
 
 ## Where we are
@@ -13,7 +13,7 @@
 |---|---|---|
 | A (Q1–14) | Must-clarify blockers | Answered. All follow-ups resolved. |
 | B (Q15–21) | Roles & permissions | Answered. Q21 confirmed. |
-| C (Q22–35) | New feature ideas | **Not answered** |
+| C (Q22–35) | New feature ideas | Answered (suggestions kept except Q23, Q29, Q32) |
 | D (Q36–47) | UX & workflow choices | **Not answered** |
 | E (Q48–54) | Deliverables & process | **Not answered** |
 
@@ -26,11 +26,15 @@ Decisions that differ from the original defaults:
 - **Q7:** class timetables are public; visitors can view one after selecting a class.
 - **Q18:** marketing can edit their own club's page and posts directly.
 - **Demo:** no separate demo mode. The v1 release is a closed test (not a public launch). Dhruv and people they allow can test it, until the team decides on further development. Testers are the GitHub contributors Dhruv allows on the repo. v1 is hosted as one private copy (e.g. a password-protected link) that contributors open. No public hosting is needed. [ASSUMPTION] Contributors get the link and login from Dhruv; no in-app invite system for v1. [ASSUMPTION] v1 launches with only the timetables Dhruv already has (their own class plus a few others), so other cohorts will be empty until loaded.
+- **Q23:** same-day class changes: in-app banner is v1; urgent email is v1.1; push is later.
+- **Q29:** in-app notification inbox is v1; email summary/digest is v1.1.
+- **Q32:** extra map layers (toilets, lifts, prayer rooms, ATMs etc.) are later. v1 keeps only buildings, vending machines, classrooms and water dispensers.
+- **Rest of C:** [ASSUMPTION] all other items follow my suggestions (v1: Q22, Q25, Q26, Q33, Q34; v1.1: Q24, Q27, Q28, Q30, Q31; later: Q35). Dhruv to correct if wrong.
 - **Q21:** no automatic role expiry. Users are prompted each academic year to update programme, year, class and clubs. If they lapse or change, elevated roles (CR/VCR, president, PRO, facrep) end and admin must assign them again.
 
 ## What's next
 
-1. Answer sections C, D and E.
+1. Answer sections D and E.
 2. Update the analysis file (permissions matrix, state machines, requirements) to match the answers.
 3. Only then write the deliverables: `polished-brief.md`, `uml-user-workflows.md` and `ui-prototypes/`.
 
