@@ -278,13 +278,15 @@ Answer by number. Each question has a **suggested default**. Replying "default" 
 
 ### D. UX & Workflow Choices
 
+*[ASSUMPTION] Q36–38, Q40, Q41, Q43–47 keep the defaults below; Q39 and Q42 have notes.*
+
 36. **Feed ordering:** upcoming events by start time (soonest first), or newest posts first? *Default: upcoming by start time; separate "Latest updates" strip.*
 37. **Default reminders:** which events trigger emails — events of clubs you joined, events you RSVP'd to, or all official events? Default timing? *Default: joined clubs + RSVPs; 24 h before; user can add more.*
 38. **Notification fatigue controls:** per-category on/off, quiet hours, digest? *Default: per-category toggles in v1; digest and quiet hours v1.1.*
-39. **Community chat — what is it?** (a) real-time chat rooms (WhatsApp/Discord style), (b) a social feed of posts with comments, or (c) per-club discussion boards? What is the "nightvault socials tab" reference? Please describe or share a screenshot. *Default: (b) post feed, v1.1.*
+39. **Community chat — what is it?** (a) real-time chat rooms (WhatsApp/Discord style), (b) a social feed of posts with comments, or (c) per-club discussion boards? What is the "nightvault socials tab" reference? Please describe or share a screenshot. *Default: (b) post feed, v1.1.* **Answer:** reference is the Night Vault social feed (https://www.night-vault.com/social/feed). [ASSUMPTION] I could not load its contents (the page rendered only a title), so keep (b) post feed, v1.1, until Dhruv describes or screenshots it.
 40. **Chat moderation:** who moderates (admin only, or club presidents in their spaces)? Anonymous posting allowed? *Default: admin + club presidents in their own spaces; no anonymity.*
 41. **Walking directions scope:** (a) straight-line/landmark guidance on a custom map, (b) pre-drawn routes between buildings, (c) a "Open in Google Maps" link-out, (d) a full routing graph? *Default: custom map for browsing + (c) for directions in v1; (b) later.*
-42. **Map indoor detail:** building-level only, or room/floor level inside buildings? *Default: building-level with a room → building lookup ("LT3 is in Building X, 1st floor").*
+42. **Map indoor detail:** building-level only, or room/floor level inside buildings? *Default: building-level with a room → building lookup ("LT3 is in Building X, 1st floor").* **Answer:** no indoor detail and no building/classroom photos for now, because there is currently no way to get pictures or data of buildings and classrooms. [ASSUMPTION] The map shows only the points Dhruv can place by hand; the room → building lookup covers only rooms Dhruv supplies, and photos can be added later.
 43. **"Live event locations":** is it enough to pin events at their venue while they're happening? *Default: yes.*
 44. **Opening hours owner:** admin only, or venue managers (e.g. cafeteria staff) get a limited account? *Default: admin only in v1.*
 45. **Planner:** personal only, or shareable with friends/study groups? Does it auto-fill with classes? *Default: personal, auto-overlays timetable, v1.1.*

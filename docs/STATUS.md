@@ -14,7 +14,7 @@
 | A (Q1–14) | Must-clarify blockers | Answered. All follow-ups resolved. |
 | B (Q15–21) | Roles & permissions | Answered. Q21 confirmed. |
 | C (Q22–35) | New feature ideas | Answered (suggestions kept except Q23, Q29, Q32) |
-| D (Q36–47) | UX & workflow choices | **Not answered** |
+| D (Q36–47) | UX & workflow choices | Answered (defaults kept; Q39 pending a description, Q42 changed) |
 | E (Q48–54) | Deliverables & process | **Not answered** |
 
 Decisions that differ from the original defaults:
@@ -30,11 +30,14 @@ Decisions that differ from the original defaults:
 - **Q29:** in-app notification inbox is v1; email summary/digest is v1.1.
 - **Q32:** extra map layers (toilets, lifts, prayer rooms, ATMs etc.) are later. v1 keeps only buildings, vending machines, classrooms and water dispensers.
 - **Rest of C:** [ASSUMPTION] all other items follow my suggestions (v1: Q22, Q25, Q26, Q33, Q34; v1.1: Q24, Q27, Q28, Q30, Q31; later: Q35). Dhruv to correct if wrong.
+- **Q39:** reference is the Night Vault social feed. [ASSUMPTION] Its contents could not be loaded, so the default stays: post feed with comments, v1.1. Dhruv to describe or screenshot it.
+- **Q42:** no indoor detail or building/classroom photos for now, since there is no source for that data. Map shows only hand-placed points; room lookup covers only rooms Dhruv supplies.
+- **Rest of D:** defaults kept (feed by start time plus "Latest updates" strip; joined clubs + RSVPs, 24 h; per-category toggles; admin + presidents moderate, no anonymity; custom map + Google Maps link-out; pin events at venue; admin-only opening hours; personal planner v1.1; English only; responsive web, PWA later).
 - **Q21:** no automatic role expiry. Users are prompted each academic year to update programme, year, class and clubs. If they lapse or change, elevated roles (CR/VCR, president, PRO, facrep) end and admin must assign them again.
 
 ## What's next
 
-1. Answer sections D and E.
+1. Answer section E (and send a description of the Night Vault feed for Q39).
 2. Update the analysis file (permissions matrix, state machines, requirements) to match the answers.
 3. Only then write the deliverables: `polished-brief.md`, `uml-user-workflows.md` and `ui-prototypes/`.
 
