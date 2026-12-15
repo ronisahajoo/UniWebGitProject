@@ -1,6 +1,6 @@
 # Project Status: read this first
 
-**Last updated:** 2026-12-14 by Dhruv (with Claude)
+**Last updated:** 2026-12-15 by Dhruv (with Claude)
 **Stage:** Requirements & planning. No code yet.
 
 ## Where we are
@@ -43,9 +43,9 @@ Decisions that differ from the original defaults:
 
 ## What's next
 
-1. Review `polished-brief.md` and correct anything wrong.
-2. Analysis file updated (done 2026-12-14): phasing 1.4, requirements 2.1, permissions matrix 2.3, state machines 2.4, stack. Review it and flag anything wrong.
-3. `polished-brief.md` written (2026-12-14). Still to write: `uml-user-workflows.md` and `ui-prototypes/`.
+1. Review `polished-brief.md` and the analysis file; flag anything wrong.
+2. `uml-user-workflows.md` written (2026-12-15): use case diagram, 10 activity workflows with validation tables, 6 state machines. Review it and answer the 7 open points in its section 4 (each has a default).
+3. Still to write: `ui-prototypes/` (clickable low-fi HTML, screen list in analysis 2.6 C).
 
 ## Open blockers
 
