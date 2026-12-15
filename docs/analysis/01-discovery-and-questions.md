@@ -57,7 +57,7 @@ Anything marked `[ASSUMPTION]` is a guess, not a decision.
 | **v1.1** | Urgent class-change **email**; email summary/digest and quiet hours; RSVP / "Interested"; .ics / Google Calendar export; club-only announcements; exam timetable; offline/PWA cache; planner (personal, overlays timetable); community post feed with comments and moderation | Valuable, but each adds real complexity |
 | **Later (v2)** | Push notifications; extra map layers (toilets, lifts, accessible routes, prayer rooms, ATMs, printers, parking, bus stops, food); pre-drawn walking routes; indoor/room detail and building photos; freshers/orientation mode; assignment links and assignment clash alerts; transport/bus times; camera navigation; French language | Needs data the team doesn't have, or advanced tech |
 
-Context: there is **no deadline and no individual task assignment** (Q48). The team is producing documentation first, and v1 is a closed test for contributors Dhruv allows, hosted as one private copy. v1 launches with only the timetables Dhruv already has.
+Context: there is **no deadline and no individual task assignment** (Q48). The team is producing documentation first, and v1 is a closed test for contributors Roni allows, hosted as one private copy. v1 launches with only the timetables Roni already has.
 
 ---
 
@@ -80,7 +80,7 @@ IDs are provisional. **M** = must (v1), **S** = should (v1.1), **C** = could (la
 - TT-3 (M) A CR/VCR can add a replacement, cancel a session or change its room/time, **only for their own cohort**. (Q16, Q22)
 - TT-4 (M) Every change records who made it, when, the old value, the new value and an optional reason. The change is visible to the cohort.
 - TT-5 (M) A change to a session within the next 24 h shows an urgent **in-app banner** and appears in the notification inbox. Urgent email is v1.1; push is later. (Q23)
-- TT-6 (M) An admin imports the base semester timetable from a spreadsheet each semester. v1 launches with only the timetables Dhruv already has. (Q11)
+- TT-6 (M) An admin imports the base semester timetable from a spreadsheet each semester. v1 launches with only the timetables Roni already has. (Q11)
 - TT-7 (M) "Today / Next up" card: next class, room, walking time, and any change since yesterday. (Q25)
 - TT-8 (M) Admin-managed term calendar: semesters, teaching weeks, holidays, exam period. (Q26)
 - TT-9 (S) Exam timetable view. (Q24)
@@ -95,7 +95,7 @@ IDs are provisional. **M** = must (v1), **S** = should (v1.1), **C** = could (la
 **EVT: Events and feed**
 - EVT-1 (M) An event request requires title, organiser, date/time, venue (linked to a map location), description, optional poster and category.
 - EVT-2 (M) **Who can submit:** club presidents/PROs (club events), the Student Union (union events) and facreps (club-less events). Visitors, ordinary students and CR/VCR cannot submit events. (Q6, Q8)
-- EVT-3 (M) **Who approves:** the club's PRO for that club's events; the Student Union **president or vice president** for club-less events (the treasurer and secretary cannot); an admin can approve any event. Reviewers approve, reject with a reason, or request changes. (Q4)
+- EVT-3 (M) **Who approves:** the club's PRO for that club's events; the Student Union **president or vice president** for club-less events (the treasurer and secretary cannot); an admin can approve any event, and approves a club's events when that club has no PRO. Reviewers approve, reject with a reason, or request changes. (Q4)
 - EVT-4 (M) A marketing member may approve an event they submitted themselves; every self-approval is written to the admin audit log. `[ASSUMPTION]` the same applies to an SU president/VP approving their own submission. (Q19)
 - EVT-5 (M) Approved events appear in the feed and calendar. The feed shows upcoming events by **start time (soonest first)** with countdowns, plus a separate "Latest updates" strip for new posts. (Q36)
 - EVT-6 (M) After approval, edits to **date, time, venue, or cancellation** send the event back to review and notify attendees. Typo and description edits do not. (Q17)
@@ -105,14 +105,14 @@ IDs are provisional. **M** = must (v1), **S** = should (v1.1), **C** = could (la
 **NOTIF: Notifications**
 - NOTIF-1 (M) Email reminder before events from clubs the user joined (and, once RSVP exists, events they RSVP'd to). Default 24 h before; the user can add more timings. (Q37) `[ASSUMPTION]` event reminder emails stay in v1 because they are a core brief feature; Q23 moved only the *urgent class-change* email to v1.1.
 - NOTIF-2 (M) Per-category on/off toggles for notifications. (Q38)
-- NOTIF-3 (M) Clash alert when an event overlaps a class in the user's timetable. Classes only; no assignments in v1. (Q5)
+- NOTIF-3 (M) Clash alert when an event from a club the user joined overlaps a class in their timetable (events they RSVP to once RSVP exists). Classes only; no assignments in v1. (Q5)
 - NOTIF-4 (M) In-app notification inbox (centre). (Q29)
 - NOTIF-5 (S) Urgent class-change email; daily digest/email summary; quiet hours. (Q23, Q29, Q38)
 - NOTIF-6 (C) Push notifications.
 
 **MAP: Campus map, hours, search**
 - MAP-1 (M) Clickable campus map with hand-placed points: buildings, classrooms, vending machines, water dispensers. Extra layers are later. (Q32)
-- MAP-2 (M) Selecting a place shows details (name, opening hours, events there today). **No building/classroom photos and no indoor detail for now**; a room → building lookup covers only the rooms Dhruv supplies. (Q42)
+- MAP-2 (M) Selecting a place shows details (name, opening hours, events there today). **No building/classroom photos and no indoor detail for now**; a room → building lookup covers only the rooms Roni supplies. (Q42)
 - MAP-3 (M) Directions are an "Open in Google Maps" link-out. Pre-drawn routes are later. (Q41)
 - MAP-4 (C) Camera navigation; full routing graph.
 - SRCH-1 (M) Basic global search across rooms, buildings, clubs and events. (Q33)
@@ -124,6 +124,7 @@ IDs are provisional. **M** = must (v1), **S** = should (v1.1), **C** = could (la
 - FAC-1 (M) A facrep (separate role, admin-appointed) posts updates; they are visible to all logged-in students and filterable by faculty. (Q13)
 - FAC-2 (M) Facreps can submit club-less events (EVT-2).
 - FAC-3 (M) A facrep's **deleted posts are kept hidden**, visible only to the owner and admin. The public trail is a log of actions and achievements and never shows deleted posts. (Q14)
+- FAC-4 (M) Trail entries come from two sources: published posts are added automatically, and a facrep can submit an "achievement" entry (title and short description) that stays pending until an admin confirms it. Only confirmed, undeleted entries show publicly; edits keep their history. `[ASSUMPTION]` no student "report this entry" button in v1.
 
 **SOC: Community** (v1.1; Q39)
 - SOC-1 (S) A social feed of posts with comments, modelled on the Night Vault socials tab: communities (e.g. Off Topic, Exams, Education; clubs could have their own), post with text and optional image, upvote/downvote, comment count, save/bookmark, post search and a recent-posts panel.
@@ -189,7 +190,7 @@ Edge cases: edits after reminders were sent; cancelling after people RSVP'd; two
 
 **Timetable session change**
 `Scheduled → {Cancelled | Moved (time/room) | Replaced} → (Amended again) → Past`
-Edge cases: CR and VCR edit at the same moment (last write wins vs locking); a change inside the 1-hour window (banner only in v1); a change to a recurring session (this week only, or all weeks); undo of a mistaken cancellation; the base timetable is re-uploaded after manual changes.
+Edge cases: CR and VCR edit at the same moment (last write wins vs locking); a change inside the 24-hour banner window (banner only in v1); a change to a recurring session (this week only, or all weeks); undo of a mistaken cancellation; the base timetable is re-uploaded after manual changes.
 
 **Club membership**
 `Not member → {Member (open club) | Pending (club marked "approval required")} → Left / Removed`
@@ -286,7 +287,7 @@ Answer by number. Each question has a **suggested default**. Replying "default" 
 *[ASSUMPTION] Q22, Q24–28, Q30, Q31, Q33–35 follow the suggestions below; only Q23, Q29 and Q32 were changed.*
 
 22. **Cancellations and room changes** by CR/VCR, not only replacements. *Suggest: v1.*
-23. **Urgent notifications** for same-day class changes: email + in-app, or also SMS/push? *Suggest: v1 email + in-app banner; push later.* **Answer:** in-app banner stays v1; email for urgent changes moves to v1.1; push stays later.
+23. **Urgent notifications** for class changes in the next 24 hours: email + in-app, or also SMS/push? *Suggest: v1 email + in-app banner; push later.* **Answer:** in-app banner stays v1; email for urgent changes moves to v1.1; push stays later.
 24. **Exam timetable** view. *Suggest: v1.1.*
 25. **"Today / Next up" dashboard card** with next class, room and walking time. *Suggest: v1.*
 26. **Term calendar** (semesters, teaching weeks, holidays, exam period). *Suggest: v1, admin-managed.*
@@ -310,7 +311,7 @@ Answer by number. Each question has a **suggested default**. Replying "default" 
 39. **Community chat — what is it?** (a) real-time chat rooms (WhatsApp/Discord style), (b) a social feed of posts with comments, or (c) per-club discussion boards? What is the "nightvault socials tab" reference? Please describe or share a screenshot. *Default: (b) post feed, v1.1.* **Answer:** reference is the Night Vault social feed (https://www.night-vault.com/social/feed). **Screenshot received (14 Dec):** a Reddit-style feed. Left: Home, Articles and a list of communities (Off Topic, Exams, Education, All communities). Centre: posts with author, community, age, text and optional image, upvote/downvote score, comment count and a save/bookmark button. Top: post search, Create post, notification bell. Right: a "Recent posts" panel. Posts are shown as "Anon" with a random avatar. So Q39 = (b) post feed with comments, v1.1, organised into communities; per-club discussion boards (c) map naturally onto the communities. Night Vault posts anonymously, but **Q40 stays: no anonymity** (confirmed 14 Dec).
 40. **Chat moderation:** who moderates (admin only, or club presidents in their spaces)? Anonymous posting allowed? *Default: admin + club presidents in their own spaces; no anonymity.*
 41. **Walking directions scope:** (a) straight-line/landmark guidance on a custom map, (b) pre-drawn routes between buildings, (c) a "Open in Google Maps" link-out, (d) a full routing graph? *Default: custom map for browsing + (c) for directions in v1; (b) later.*
-42. **Map indoor detail:** building-level only, or room/floor level inside buildings? *Default: building-level with a room → building lookup ("LT3 is in Building X, 1st floor").* **Answer:** no indoor detail and no building/classroom photos for now, because there is currently no way to get pictures or data of buildings and classrooms. [ASSUMPTION] The map shows only the points Dhruv can place by hand; the room → building lookup covers only rooms Dhruv supplies, and photos can be added later.
+42. **Map indoor detail:** building-level only, or room/floor level inside buildings? *Default: building-level with a room → building lookup ("LT3 is in Building X, 1st floor").* **Answer:** no indoor detail and no building/classroom photos for now, because there is currently no way to get pictures or data of buildings and classrooms. [ASSUMPTION] The map shows only the points Roni can place by hand; the room → building lookup covers only rooms Roni supplies, and photos can be added later.
 43. **"Live event locations":** is it enough to pin events at their venue while they're happening? *Default: yes.*
 44. **Opening hours owner:** admin only, or venue managers (e.g. cafeteria staff) get a limited account? *Default: admin only in v1.*
 45. **Planner:** personal only, or shareable with friends/study groups? Does it auto-fill with classes? *Default: personal, auto-overlays timetable, v1.1.*

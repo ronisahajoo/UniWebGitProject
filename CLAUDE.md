@@ -12,8 +12,8 @@ Core Version 1 areas include:
 - **Timetables & Replacement Classes:** Course/cohort timetables, with replacement class updates managed by CRs and VCRs.
 - **Clubs:** Club discovery, joining clubs, and dedicated club pages.
 - **Events & News Feed:** Marketing-approved official events, presented in a recent-first news-style feed with upcoming event countdowns.
-- **Notifications & Clash Alerts:** Customizable email reminders before events, plus automatic clash alerts when events overlap with classes or due assignments.
-- **Planner & Community:** A customizable revision/class planner and a community chat/socials tab.
+- **Notifications & Clash Alerts:** Customizable email reminders before events, plus automatic clash alerts when events from joined clubs overlap with classes (assignment clashes come later).
+- **Planner & Community (v1.1):** A customizable revision/class planner and a community socials feed. Not in v1.
 - **Schedules & Campus Map:** Opening hours (such as Badshaah and the cafeteria) and an interactive map with walking directions, live event locations, and points of interest (buildings, vending machines, classrooms, water dispensers).
 - **Facrep Updates:** Updates posted by faculty representatives with a visible trail of actions/statements.
 

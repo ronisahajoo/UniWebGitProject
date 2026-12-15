@@ -41,7 +41,7 @@ A single, trusted place where a student picks their programme, year, class and c
 
 ### Version 1: closed private test
 
-v1 is a **closed test**, not a public launch. Dhruv and the GitHub contributors they allow use one private, password-protected copy. v1 launches with only the timetables the team already has, so other cohorts are empty until loaded.
+v1 is a **closed test**, not a public launch. Roni and the GitHub contributors they allow use one private, password-protected copy. v1 launches with only the timetables the team already has, so other cohorts are empty until loaded.
 
 | Area | v1 includes |
 |---|---|
@@ -49,11 +49,11 @@ v1 is a **closed test**, not a public launch. Dhruv and the GitHub contributors 
 | **Timetables** | Class timetables by programme, year and class, public to view. CR/VCR post replacements, cancellations and room changes for their own cohort, each with a visible change record. A "Today / Next up" card shows the next class, room and walking time. An admin-managed term calendar shows semesters, teaching weeks, holidays and exam periods. |
 | **Clubs** | Club directory and club pages. Students join instantly (a president can require approval). Presidents and club PROs edit the club page and posts. |
 | **Events and feed** | Official events in a feed ordered by start time, with countdowns, plus a "Latest updates" strip. Submission and approval follow section 5. |
-| **Notifications** | Email reminders before events from clubs the user joined (default 24 hours before). Per-category on/off toggles. An in-app notification inbox and an urgent in-app banner for same-day class changes. |
-| **Clash alerts** | An alert when an event overlaps a class in the user's timetable (classes only in v1). |
+| **Notifications** | Email reminders before events from clubs the user joined (default 24 hours before). Per-category on/off toggles. An in-app notification inbox and an urgent in-app banner when a class in the next 24 hours is cancelled or moved. |
+| **Clash alerts** | An alert when an event from a club the user joined overlaps a class in their timetable (classes only in v1). |
 | **Schedules and map** | Opening hours with exceptions and "open now". A clickable campus map with hand-placed points: buildings, classrooms, vending machines and water dispensers. Directions open in Google Maps. Events happening now are pinned at their venue. |
 | **Search and trust** | Basic search across rooms, buildings, clubs and events. "Official" badge and "last updated" on timetable entries, hours and events. |
-| **Facrep updates** | Facreps post updates, visible to all logged-in students and filterable by faculty. A public trail logs their actions and achievements. Deleted posts stay hidden, visible only to the owner and admin. |
+| **Facrep updates** | Facreps post updates, visible to all logged-in students and filterable by faculty. A public trail logs their actions and achievements: published posts are added automatically, and the facrep can submit an achievement entry that shows only after an admin confirms it. Deleted posts stay hidden, visible only to the owner and admin. |
 
 ### Version 1.1: first follow-up
 
@@ -94,7 +94,7 @@ Every elevated role sits on a student account and is **scoped** to a club, cohor
 
 | Event type | Submitted by | Approved by |
 |---|---|---|
-| Club event | President or PRO | That club's PRO (admin can also approve) |
+| Club event | President or PRO | That club's PRO (admin can also approve; admin approves if the club has no PRO) |
 | Union event | Student Union | SU president or VP (admin can also approve) |
 | Club-less event | Facrep or SU | SU president or VP (admin can also approve) |
 
@@ -120,7 +120,7 @@ After approval, a change to **date, time, venue, or a cancellation** goes back t
 - The platform is for the **University of Mauritius** and uses its student email domain.
 - Club event reminder emails stay in v1; only the urgent class-change email moved to v1.1.
 - An SU president or VP approving their own submission is treated like marketing self-approval: allowed and audit-logged.
-- Contributors receive the private link and login from Dhruv; there is no in-app invite system.
+- Contributors receive the private link and login from Roni; there is no in-app invite system.
 - The brief's assignment clash alerts are dropped from v1, because there is no assignment data. Student deadlines come later through the planner.
 
 **Risks**

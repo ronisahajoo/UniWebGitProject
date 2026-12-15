@@ -182,7 +182,7 @@ flowchart TD
 
 | Event type | Submitted by | Reviewer |
 |---|---|---|
-| Club event | Club president or PRO | That club's PRO (admin can also review) |
+| Club event | Club president or PRO | That club's PRO (admin can also review; admin reviews if the club has no PRO) |
 | Union event | SU officer | SU president or VP (admin can also review) |
 | Club-less event | Facrep or SU | SU president or VP (admin can also review) |
 
@@ -329,7 +329,10 @@ flowchart TD
     f3 -- no --> f4([403])
     f3 -- yes --> f5[Publish]
     f5 --> f6[Visible to all logged-in students, filterable by faculty]
-    f5 --> f7[Add entry to public trail]
+    f5 --> f7[Add entry to public trail automatically]
+    f2 --> fa[Facrep submits an achievement entry]
+    fa --> fb[Pending: admin confirms or rejects]
+    fb -- confirmed --> f7
     f6 --> f8{Later action}
     f8 -- Edit --> f9[Save new version, history kept]
     f8 -- Delete --> f10[Hide post: visible to owner and admin only]
@@ -484,7 +487,7 @@ stateDiagram-v2
 
 ## 4. Open points for the team
 
-These came up while drawing the flows. Each has a default so work can continue; correct any that are wrong.
+These came up while drawing the flows. **All 7 defaults confirmed on 2026-12-15.**
 
 1. **Cancelling a published event (W3).** Default here: cancel immediately and notify. The brief says cancellation goes back to review. Which one?
 2. **Pending request when the submitter's role lapses (W2).** Default: stays in the queue with a warning. OK?
